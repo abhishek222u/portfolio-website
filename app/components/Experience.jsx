@@ -45,7 +45,7 @@ export default function Experience() {
     {
       role: "Web Developer",
       company: "Swap IT Hub",
-      period: "2023 - 2024",
+      period: "2022 - 2024",
       description: "Worked as a Full Stack Developer, building and maintaining scalable web applications using the MERN stack (MongoDB, Express.js, React.js, Node.js) and PHP Laravel, handling both frontend UI and backend APIs."
     }
   ];
