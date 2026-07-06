@@ -39,13 +39,13 @@ export default function Experience() {
     {
       role: "Full Stack Developer",
       company: "Softradix Technologies",
-      period: "2024 - 2025",
+      period: "2023 - 2025",
       description: "Contributed as a Full Stack Developer by designing and developing complete web applications using MERN Stack and Laravel, covering frontend development, backend logic, API integration, and database management."
     },
     {
       role: "Web Developer",
       company: "Swap IT Hub",
-      period: "2022 - 2024",
+      period: "2022 - 2023",
       description: "Worked as a Full Stack Developer, building and maintaining scalable web applications using the MERN stack (MongoDB, Express.js, React.js, Node.js) and PHP Laravel, handling both frontend UI and backend APIs."
     }
   ];
