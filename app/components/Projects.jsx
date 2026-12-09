@@ -28,11 +28,11 @@ export default function Projects() {
 
   const projects = [
     {
-      title: "Sheydance",
-      description: "Sheydance.com is an online dance class and talent platform that helps people find, book, and enjoy dance lessons in their area.",
-      tags: ["laravel", "React js", "coolify", "socket io", 'node js'],
-      links: { demo: "https://sheydance.com/", code: "#" },
-      color: "from-blue-500 to-cyan-500"
+      title: "MyPocketMeal",
+      description: "MyPocketMeal is a mobile app with a custom backend. Users scan a food image with AI, get the scan results, and then find the matching meal from the in-app library.",
+      tags: ["React Native", "Node js", "Express", "PostgreSQL", "AI"],
+      links: { demo: "#", code: "#" },
+      color: "from-orange-500 to-amber-500"
     },
     {
       title: "Aether Ai Website + Dashboard",
@@ -42,11 +42,18 @@ export default function Projects() {
       color: "from-purple-500 to-pink-500"
     },
     {
-      title: "Govt Job Portal",
-      description: "AllGovJobs.com is an Indian government job aggregator and information portal that provides job seekers with up-to-date listings of government and public sector job opportunities across India",
-      tags: ["Next js", "Node js", "Tailwind css", "socket.io", "postgress sql"],
-      links: { demo: "https://allgovjobs.com/", code: "#" },
-      color: "from-green-500 to-emerald-500"
+      title: "PharmmaEx CRM",
+      description: "PharmmaEx CRM is an AI-powered desk for exhibitor, visitor, and franchise leads. Teams import spreadsheets, use AI to clean duplicates and organize contacts, then reach people on SMS, WhatsApp, and email from one dashboard.",
+      tags: ["Next js", "Node js", "Tailwind css", "PostgreSQL", "AI"],
+      links: { demo: "https://pharmmaexcrm.agiledigitaledge.dev", code: "#" },
+      color: "from-cyan-500 to-blue-500"
+    },
+    {
+      title: "Bashdit",
+      description: "Bashdit is a party-planning app where hosts find venues and vendors, check availability, book, and send invites in one place. Vendors list their business, manage bookings and messages, and get paid through the app.",
+      tags: ["React js", "Node js", "Tailwind css", "MongoDb"],
+      links: { demo: "https://bashdit.com/", code: "#" },
+      color: "from-pink-500 to-rose-500"
     },
     {
       title: "Top Tipper",
@@ -54,21 +61,8 @@ export default function Projects() {
       tags: ["React js", "Node js", "Tailwind css", "postgress sql"],
       links: { demo: "https://toptipper.co", code: "#" },
       color: "from-green-500 to-emerald-500"
-    },
-    {
-      title: "Smart Nest Shopify App",
-      description: "Smart Nest (likely referring to Smart Collection) is a Shopify app that allows merchants to create nested sub-collections (categories within categories) and organized menus, making it easier for customers to browse and find products on the store.",
-      tags: ["Remix js", "Node js", "Polaris", "Shopify"],
-      links: { demo: "", code: "#" },
-      color: "from-green-500 to-emerald-500"
-    },
-    {
-      title: "Telecey",
-      description: "Telecey is a community-based platform that helps users find and compare the best telecom services and mobile plans by gathering real-time, location-based reviews and feedback from other consumers.",
-      tags: ["Laravel", "Sql", "Css",],
-      links: { demo: "https://telecey.com/", code: "#" },
-      color: "from-green-500 to-emerald-500"
-    },
+    }
+
   ];
 
   return (

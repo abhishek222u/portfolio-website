@@ -31,10 +31,10 @@ export default function Experience() {
 
   const experiences = [
     {
-      role: "Full Stack Developer",
+      role: "Ai Full Stack Developer",
       company: "Agile Digital Edge Pvt. Ltd.",
       period: "2025 - Present",
-      description: "Worked as a Senior Full Stack Developer, architecting and developing high-performance applications using MERN Stack and Laravel, overseeing frontend architecture, backend services, API integrations, and database optimization."
+      description: "Worked as a Senior AI Full Stack Developer, architecting and developing high-performance applications using the MERN Stack and Laravel, and building AI features into those products, while overseeing frontend architecture, backend services, API integrations, and database optimization."
     },
     {
       role: "Full Stack Developer",
